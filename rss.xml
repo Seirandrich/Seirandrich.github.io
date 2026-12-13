@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DuckNest</title>
+    <link>https://seirandrich.github.io/</link>
+    <description>DuckNest · 文章与随记。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://seirandrich.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>战场的两面：MGSV杂谈</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-383958/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-383958/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:55:00 GMT</pubDate>
+      <description>&lt;p&gt;请冷静下来，听我说，距离MGSV的发售...恐怕已经过去了十一年。但是在这 11 年里，很难说游戏行业有什么真正意义上的变革。毕竟控制器的输入范式已经在 PS2 时代被双摇杆所确立，而 PS3 时代的 3D 图像已经不再那么多边形化。在接下来的两个世代，游戏厂商做的事情无非是让画面更精致、像素点更多、场景内的可交互要素更丰富一类的增量更新。所以当我游玩 PS3 末期跨世代发售的《合金装备：幻痛》时，感受到的反而是一种无痛的游戏体验。因为不管是画面还是操作，我都一点老游戏税都没有交。 我的一周目总游戏时长在 130 个小时左右，总击杀人数是 101。我的偏好自然是使用非致命武器（这也是游戏经济系统所鼓励的）。刚上手 MGSV 的时候，我意识到到它与其他潜行游戏显著的不同点之一在于其并不要求你事先制定一个相对完美的潜入计划（也就是传统意义上的在信息不对称的情况下“做题”，或者通过看攻略或者试错获得信息）：从阴影中沿着墙走，不可见地完成任务目标。反之，小岛秀夫在《幻痛》中提供了一种动态战场。这意味着一次完美潜行尝试的失败并不意味着游戏的结束：玩家可以尝试从一个方向逃离，再从另外一个方向重新…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>西部神话的终幕：谈边疆伦理与RDR1</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-382919/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-382919/</guid>
+      <pubDate>Wed, 11 Nov 2026 18:35:00 GMT</pubDate>
+      <description>&lt;p&gt;Rockstar似乎并不希望John Marston像流行文化中的西部英雄一样，在夕阳的余晖中骑着马登场。他从一艘渡轮走进Blackwater，码头正在卸下一辆汽车；两名西装革履的联邦探员押着枪手穿过这座城市，把他送上一列向西的火车。他停在了铁轨旁的定居点Armadillo，而铁轨不断往西延伸。 哦，铁路，文明的边界。她也是文明一次又一次越过边界时在土地上留下的锋线。在任何关于西进运动的神话中，铁路都是一个无法缺席的存在。铁路象征着新的财富与新的机会——而这份珍宝原先属于荒野。铁路的延伸也意味着荒野不再是荒野——即将诞生新的定居点与新的繁华，当然还有新的人生。相信西部的人愿意相信他们可以靠自己劳作的双手换取新的身份与自由，而这种自由被新的土地、铁路所带来的繁荣与国家机器的未来承诺所许诺。Once Upon a Time in the West中的娼妓Jill——她正是美国梦这一符号的具象化，继承了亡夫所买下的铁路沿线的土地的她凭借自己的劳作与斗争，成为了一位体面的女主人。这种以勤恳本分地劳作作为离开旧身份的赎身契，一种变形的清教徒伦理，正是乐观主义者眼中整个西部神话的底色。 女农场主…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>“RT好, 好就好在诏安” 《WH40K: Rogue Trader》随记与碎碎念</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-369936/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-369936/</guid>
+      <pubDate>Wed, 11 Mar 2026 14:04:00 GMT</pubDate>
+      <description>&lt;p&gt;其实这只是我玩的第二部owlcat游戏, 虽然他们拿得出手的也就只有rt和pf12, 非要说还有个即将发布的dark heresy. 这游戏发布的时候记得我校主机群里一个老资历锤友锐评爽游不玩, 不够grimdark. 但我只是一个猫头猫孝子, 毕竟一开始大家都是在拥王者吧或者r/kingmaker讨论这部游戏, 而我比起grimdark还是更关心grimdank, 所以其实我无所谓. 但是作为owlcat孝子的我也自然很了解这群人的尿性, 至少等游戏发布两年, bug修七七八八了, dlc出至少一半之后再玩——也就是现在了. 在想起rt之前我先玩了30个小时左右的cp2077, 一开始沉浸于很久没有体验过的开放世界感(尤其是地图机制和任务上的自由度), 但说实话我感觉更像是一种对毕业压力的逃避, 把2077玩成了mgsr模拟器的我起初对这个游戏相当满意, 直到我过完了Panam的完整恋爱剧情, 也就是cdpr给顺直男准备的唯一指定攻略对象之后, 我总觉得差点什么重要的东西. Panam的剧情说长不长说短也不短, 估计至少三小时的任务量吧, 但任务也做了批也凿了坦克里神经连在一起做也…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>Daccordi Opera circa 1992</title>
+      <link>https://seirandrich.github.io/post/daccordi-opera/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/daccordi-opera/</guid>
+      <pubDate>Wed, 11 Feb 2026 16:51:00 GMT</pubDate>
+      <description>&lt;p&gt;1992年的daccordi钢架，车架管材选用Columbus公司的nivacrom genius，更薄的管壁可以做到更大的管径，与lug时代的slx相比能够提供更好的刚性。daccordi也因此在自家的次旗舰车型opera上抛弃了lug连接件，转向了tig氩弧焊——此时的旗舰车型griffe还是lug+slx的传统组合。前叉同样是来自Columbus公司的el rinforzati，名字的大意就是“有补强的轻量化”。架叉的组合在上管c-c57立管c-c58的大尺码下，仍然达到了2600g左右的重量。 这架子出现在黄鱼上之后我一眼就相中了她。老flite坐垫，sp-7400坐管，Luigi Daccordi签名3t鹅颈把立和itm super italia 7075车把（它只重260g不到，令人惊讶的重量水平）同样随车附送。有幸得到之后第一件事就是去请@大承单车工作室 拆掉了架子上带的bb-7410方孔中轴，换上了hp-7410碗组。把车架拿回家之后先是拿wurth和wd40洗干净了内壁，之后拿hotolube的油脂做好了内壁防锈。 装车过程也是困难重重。st-9001的右手棘轮在北…&lt;/p&gt;</description>
+      <category>大技霸</category>
+    </item>
+    <item>
+      <title>我眼中, 记忆中和心中的陈红斌老师</title>
+      <link>https://seirandrich.github.io/post/un-grande-maestro/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/un-grande-maestro/</guid>
+      <pubDate>Tue, 13 Jan 2026 18:55:00 GMT</pubDate>
+      <description>&lt;p&gt;半夜看到同学在我们数学系的三人小群里转发了陈红斌老师的文章被四大之一的inventiones接收的新闻, 心绪难平. 这是一篇辗转了13年终于被接收的文章, 其中艰辛困苦能对外人道者不过万一. 我所知道的只有他在办公室里随口对我们的抱怨——自己在某个PDE难题上十年磨一剑时, 条件更强的低维结果被沉不住气的年轻数学工作者抢发. 导致他的大结果被认为原创性不足, 被ACTA拒绝接收, 而这一期刊又被认为是数学四大中最顶尖和权威者. 当时我只以为是老数学家对往事的怨怼, 毕竟他在我们这一届毕业之后也会退休, 大概多少也会享受一下含饴弄孙的生活. 可谁曾想他在退休三年后终于把文章投出. 感觉就像看到了意料之外的圆满结局, 心潮激荡难寐, 想用我许久未提过的笔记录以F_{\text{我的认知}}为条件期望的陈红斌老师. 陈老师可以说是我现在老板的正对侧式的人——他是一位讷于言而敏于行的典型人物. 得益于我校绝大多数情况下意义不大的学业导师制度——意指随机指配一名本系老师, 定期与三个左右学生见面, 关心学生的学业和生活, 我成为了他门下的学生之一. 在我与他相识的三年中, 他斑驳的头发总是蓬…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>隔壁家哥哥2026元旦第一天在...</title>
+      <link>https://seirandrich.github.io/post/ball-bearing-cleanse/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/ball-bearing-cleanse/</guid>
+      <pubDate>Thu, 01 Jan 2026 16:51:00 GMT</pubDate>
+      <description>&lt;p&gt;给轴承塞小钢珠.jpg 捡的惊天大漏上的原装ritchey碗组轴承是个世纪初神秘规格，配合一寸无牙头管但是底档巨大，具体来说就是内径27.2外径41.8，找遍全网都找不到对应规格的角接触轴承，愤而拆开。一看居然没有保持架，才发现原来ritchey宣传中的“封闭轴承”的意思是有密封的散珠轴承... 买了一袋g5 5/32工业级小钢珠，清洗壳体，打上虎头磺酸钙，塞满小钢珠。直接复活！&lt;/p&gt;</description>
+      <category>大技霸</category>
+    </item>
+    <item>
+      <title>2025个人向年度作品收集</title>
+      <link>https://seirandrich.github.io/post/bangumi-index-86981/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-index-86981/</guid>
+      <pubDate>Tue, 30 Dec 2025 15:18:52 GMT</pubDate>
+      <description>&lt;p&gt;No game, no life。今年真的一部都没玩呀。 GHOST IN THE SHELL / 攻殻機動隊 因为疫情错过了22年在西安SKP的放映，今年终于在大荧幕上看到了。押井守到底是怎样拍出如此伟大（今天我们不提前瞻）的作品的？ 茄子 アンダルシアの夏 动画拍的很好配乐写的更好，伟大程度不亚于莫霍里奇赛后采访小作文。把自行车运动真实而残酷的一面英雄化与浪漫化地展示在人前。哪怕只是环西的一个赛段也是很了不起的成就了。茄子1和乒乓才是我心中竞技体育动画该有的样子，尽管乒乓还是会有一些日本人不得不拍出来的天才情结。意大利老钢架在买了，但是直到现在我都没有买campy 11s的欲望。怎么回事呢？ Fooly Cooly(FLCL) OST 3 / フリクリ サントラ3 We don&amp;apos;t need no education/We don&amp;apos;t need no thought control/No dark sarcasm in the classroom/Teacher! Leave them kids alone! めぐりドコロ 青梅竹马麻花辫眼镜巨乳丰腴姐系纯爱力作。现在睦绒在我心中…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>Cumpleaños número 23</title>
+      <link>https://seirandrich.github.io/post/cumpleanos-23/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/cumpleanos-23/</guid>
+      <pubDate>Wed, 23 Apr 2025 16:48:54 GMT</pubDate>
+      <description>&lt;p&gt;在黑暗而又残忍的第二十一个百年, 围绕银河系次旋臂远端的苍穹一粟般的主序星公转的第三颗行星上, 一名青年在上呼吸道感染的微热中迎来了他人生中的第23个年头. 23岁的我和22岁的我似乎在精神状况上也没有什么太大的区别, 无非是22岁的我还对拿个数学PhD找个普通一本混半辈子这种生活还抱有些许幻想, 但是23岁的我发现了此路大概不通. 永远迷茫, 永远前路未卜. 至少想要在非第一性科学的代表着先进生产力的产业链上占据一席之地吧, 我如此想. 但该干什么我也不知道, 找了个RAG岗实习了小半年只感觉每天都在重复毫无意义的事——做的项目价值大概还不如我在闲时刷的百来道LeetCode. 虽然感觉要做真正impressive的有趣东西也许博士学位是不可欠的, 但是如果可能的话我也想先赚两年快钱试试业界的水深浅——至少赚够PhD期间的生活费吧. 虽然文字并不是言灵魔法或是许愿瓶, 但还是希望24岁时的自己能从逆天老登手里顺利拿到毕业证, 能至少找到一份过得去的工作或者一份我感兴趣的PhD offer. Omnia bene eveniant. 希望这一年里的自己能至少读完一本严肃文学, 一本原…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>ED《自転車ショー歌》歌詞意味</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-351328/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-351328/</guid>
+      <pubDate>Mon, 10 Mar 2025 06:57:00 GMT</pubDate>
+      <description>&lt;p&gt;听的时候总觉得听到了很多ブランドネーム, 第二天想起来去搜了一下……这都能给他谐音上啊, 太厉害了日本人的文字遊び功力 仔猫がMiyata「みゃー」Colnago「ごろにゃーご」 僕の彼女はBianchi「美人」で Peugeot「文章が」読めなくCommencal「ごめんなさい」 Look「ルックス」は良いのにKlein「暗いん」で ちょっTomasini「と マジに」困ったら Moulton「モルト（ウイスキー）」飲ませりゃBattaglin「バッタリ」 Olmo「俺も」おまえもScapin「すかんぴん（一文無しの意）」で Campagnolo「カンパを」Cannondale「たのんでる」けど Carrera「彼らは」やっぱりCasati「貸さない」と 弱音を吐くことAlan「あらん」で（なぜか関西弁） ギターをつMavic「まびく」俺たちは のび太の友達Giant「ジャイアンと」 河原のMaruishi「丸石」手にとって Masi「マジック（魔法）」をかければ黄金に Basso「ぱっ」と変わるとSpinargy「？」 世の中そんなにAmanda「甘い」じゃ ないから人生Colu…&lt;/p&gt;</description>
+      <category>存档</category>
+    </item>
+    <item>
+      <title>[翻译] Quiet Days [中国翻訳]</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-349205/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-349205/</guid>
+      <pubDate>Mon, 27 Jan 2025 14:27:00 GMT</pubDate>
+      <description>&lt;p&gt;World End Economica Doomsday Book 特典小说 翻译/图源: 我 羽賀那太可爱了克莉丝太可爱了理沙太可爱了全是我老婆, 我就是欲壑难平的阿晴! 今天的月面也下着雨. 月面的气候全都是由程序管理, 不会降下预期之外的大雨. 因此, 在下雨的日子里我的投资欲望全无的原因也许是因为意识到了自己是被管理着的人类也说不定. 我在客厅里无所事事地喝着茶, 理沙带着在雨天常读的古书走了过来. 「啊啦, 还是很无聊吗?」 「没什么, 只不过缺了点干劲罢了.」 「那不就是无聊嘛.」 「这样就很好啦.」 对于我敷衍了事的态度, 理沙带着;几分愉悦地说, 「既然闲着的话, 要来玩游戏吗?」 「游戏?」 我嫌麻烦就这样回答了她, 但是突然想到了些什么. 「既然要玩的话, 就赌点儿什么吧.」 「啊啦, 意外地有干劲呢. 好啊.」 我嘿嘿笑着说, 「赌上晚饭的点心如何?」 「……嘛, 这种程度神明大概也会原谅的吧.」 「但是也得叫上羽贺那喔.」 「羽贺那, 真是罕见呢……」 理沙露出了意外的表情, 但我也有自己的小算盘. 羽贺那虽然头脑很好, 但是是不擅长游戏的类型. 就挫挫她一直…&lt;/p&gt;</description>
+      <category>翻译</category>
+    </item>
+    <item>
+      <title>2024个人向年度作品收集</title>
+      <link>https://seirandrich.github.io/post/bangumi-index-66789/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-index-66789/</guid>
+      <pubDate>Fri, 27 Dec 2024 14:37:06 GMT</pubDate>
+      <description>&lt;p&gt;新番是一部不看的, 厕纸是只看厕纸的, 游戏是突击打完的, 这就是我们的研究生生活啊, 真是消消又极极啊. 竜の学校は山の上 - 九井諒子作品集 CRPG高手的女性作者的想象力与不同视点的人文 ニンジャスレイヤー フロムアニメイシヨン 線性層、ReLU、そして線性層！ ほうかごのロケッティア 该找时间重看《王立宇宙军》了——什么时候重看呢? edit: 2025年年初看了第二遍 搾精系彼女 孩子们, 我的amigo帮我在大阪的Animate买到了实体书——而那天下午我在冲刺西宫跟某位网友会师. ユニコーンオーバーロード 说实话Vestaria Saga 1让我对加贺的王道系剧本能力有点失望, 可能一部分原因来自于我推的女角后半段没戏份的怨念. 关卡设计那边确实很有趣很老学校, 但是难道能说仿皇骑1的UO不老学校吗? —— 虽然没开最高难打UO的我确实是感受不到这边的太多战略和战术性, 更像是更偏重RPG的东西. 但香草社我真的很赞赏你能够让我在2024年还能玩到高叉乳摇透明裙的新瓶装旧酒作品. 就连香草社写命题作文都能让我看见游戏设计上的新意啊——我说伪网状叙事与大地图, 大手日厂们…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>Farewell, thanks for all the MIPS.</title>
+      <link>https://seirandrich.github.io/post/farewell-mips/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/farewell-mips/</guid>
+      <pubDate>Tue, 29 Oct 2024 13:55:00 GMT</pubDate>
+      <description>&lt;p&gt;我并不是一个电子产品热衷者，但我仍然赶在Forerunner955这款前一代旗舰铁三运动手表停产一个月之后——国内还能买到全新库存的最后时间——在黄鱼上入手了一块。 Garmin的MIPS产线正在消亡。14年以来的真旗舰Fenix系列终于在2024的Fenix8将基本款的屏幕从MIPS换成了AMOLED，与此同时是其价格在10年间哪怕纳入通胀因子后的仍然出现的1倍左右的增长；铁人三项导向的传感器结晶Forerunner系列更是在一年前就扔掉了过时的半反射彩色屏幕，以鲜艳的AMOLED屏幕和抬腕亮屏技术取而代之。我最喜欢的产线，被朋友戏称为大号Casio的具有单色MIPS屏幕的MIL-STD-810军规低端产线产品，大巧不工的Instinct系列也业已停产，谣言中将于明年发布的新规Instinct 3更是没有一张谍照。唯一逃过一劫的是Instinct的超大杯版本Enduro3，但其一千刀的售价更是让一般用户群体望而却步，成为了富哥差异选择下的昂贵玩具。 我无意对屏幕技术的迭代和对色彩的追求说三道四，但我在8月北京正午的烈日下把手搭在弯把上时更愿意转头就能看清清晰可见的panel，而非是…&lt;/p&gt;</description>
+      <category>大技霸</category>
+    </item>
+    <item>
+      <title>奇异点苏联（平滑世界及其敌人）</title>
+      <link>https://seirandrich.github.io/post/singularity-soviet/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/singularity-soviet/</guid>
+      <pubDate>Fri, 11 Oct 2024 13:55:00 GMT</pubDate>
+      <description>&lt;p&gt;读到了相当有水平的短篇SF，一言以概之就是强化学习冷战湿件作品，时代特色相当鲜明。这才是为2020s所呼唤的作品啊。 奇异点苏联 在一个连灵魂彷佛都要熔解的炎热酷夏之夜，据称有六亿、乃至七亿双眼睛，正凝视着一枚由死者抛出的钱币，想看清楚它在桌面停止旋转的那一刻究竟会是正面还是反面。这枚钱币已在空中悬了八年；而那位掷币的赌徒——在两项与东方阵营竞争的重大事业上，选择将西方资本集中投注于其中之一，专注在「将人类送上月球」计画的总统——早已不在人世，合众国的领导者也已从民主党员转换成共和党员。 是的，长达八年！那是一段过于漫长的岁月。自一九六一年伟大的甘乃迪发表演说，宣告将在十年内让人类站上月球的那天起，合众国国民便沉醉于对宇宙的狂热之中，却也同时为一种时时萦绕心头、若有似无的不安所折磨。在陆海空军力东西方相互抗衡的今日，率先征服宇宙空间的阵营将掌握霸权，这点毋庸置疑；下一世代的领土纷争，必将以地球轨道与月面为舞台。因此将国力倾注于阿波罗计画是为了赢得冷战的正确决择。这是一个逻辑上的必然结果。西方世界的人们相信此一逻辑，或者说，期盼自己能够相信。然而，当甘乃迪倒下、詹森引退、尼克森继承计画…&lt;/p&gt;</description>
+      <category>存档</category>
+    </item>
+    <item>
+      <title>该从王道英雄谭毕业了? Vestaria Saga I 相关的碎碎念</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-343739/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-343739/</guid>
+      <pubDate>Tue, 03 Sep 2024 15:31:00 GMT</pubDate>
+      <description>&lt;p&gt;整理自我的Google Notes, 基本上是从第六章开始打完一章会写点. 本文包含但不限于: 剧透, 修改游戏文件, 主观色彩强烈的评价, 拉踩, 嘴臭. 封面是我喜欢的本作败犬女二边境贵族之女=村姑おてんば アコルト＝サン. Ch. 6 クラルの山道 有点想每打一章Vestaria Saga就写点碎碎念，毕竟一章基本上三四小时起步，像前一章ベネキア動乱这种精心设计的大地图攻坚战在兼顾凹点（顺带一提日文的凹点居然叫做吟味，有点整蛊，凹就凹吧说那么文雅干嘛）的前提下粗略估计我打了10个小时以上。时间烧了这么久总还是有点感想。 第六章クラルの山道又是一个经典火纹关卡，惯例的盘山公路关。总之就是很狭窄的蛇形道路旁塞满了埋伏和弓箭手尤其是长弓手，目标是到达地图的另一端，然后再给你加个护卫任务变相限时。但是历代火纹都是几乎没什么高低差设计的，晓女那个简陋的高低差系统也没法在游戏性上增添太多变数...本作的高低差是以单位类别来区分的，只有轻步兵可以爬上悬崖。所以也确实有点山道的感觉了。 对话质量真高不愧是加贺...想想最近打的两部火纹苍炎晓女，整部游戏下来就没什么印象深刻的配角，只记得杜瓦一般…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>Itinerarium Japonicum(続)：聖地巡礼(多图杀猫)</title>
+      <link>https://seirandrich.github.io/post/itinerarium-japonicum-4/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/itinerarium-japonicum-4/</guid>
+      <pubDate>Wed, 07 Aug 2024 14:35:00 GMT</pubDate>
+      <description>&lt;p&gt;女神异闻录5 三轩茶屋 探店齁逼多真假joker说。p1-p3是比家都熟悉的小巷入口和洗了可以加2魅力的公共浴室。 p4是白天闭店的卢布朗。 p5是撞球中心（bronze medal）。 p6是特价超市。 p7和p8一说是卢布朗内部和阁楼的原型。 机动警察2 和平保卫战 我甚至不知道这地方叫什么，但是seichimap上还真能有人把东京戒严的这几帧抠出原型来也是真的厉害...话说这楼原来是90年代就建了的吗？ 机动条子TV版有一个谜之圣地，特车二课的原型在八王子区某个垃圾填埋场...？但是那个太远了，而且我现在人已经在甲府了。我早就是山梨人了！ 伊里野的天空，UFO的夏天 甲府各处 我最喜欢的轻小说，但是作为一部20年前的作品现在已经无人关心。 p1-p6 釜无川 开国桥 在我翻译的本作前传中出现过这一地点，我甚至拍到了疑似空自的直升机在旁边做绳降。这下真有后山自卫队基地了。 p7-p12 白根高校 故事的主要舞台 p11是游泳池，更是重中之重。boy meets girl就发生在这里。得益于@菜菜子 的insta360用3米自拍杆，得以拍到跟原作描述中几乎全同的泳池内部场景。暑假开…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>Itinerarium Japonicum(三)：吉田寮・大阪・奈良・神戸 7.24-7.29</title>
+      <link>https://seirandrich.github.io/post/itinerarium-japonicum-3/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/itinerarium-japonicum-3/</guid>
+      <pubDate>Mon, 05 Aug 2024 14:35:00 GMT</pubDate>
+      <description>&lt;p&gt;p1 吉田寮 7.24 尚未进到寮内，就在外面看到了大量的看板，题材的光谱从与京大的法律斗争到蜘蛛的保护不一而足。踏进院门就是数个帐篷搭起的营地，与这一年来在全世界被高举的绿白黑红旗帜。根据HP的说法见学需要找寮生带领。寮内的事务室无人，我敲开了堆满老卡带的架子旁的游戏室的大门，其中一人领着我到了传达室，熟练地拧动了几个老广播器上的旋钮，让我稍等片刻。 我歪在门口的沙发上换新胶卷时，一个看上去就很适合带白头盔的不经打理的长刘海的中等个子男生找到我，说他将带着我参观。他不大会说英语而我也不大会说日语，但逼仄的走廊上贴满的仿佛从未被揭下过的密密麻麻的数层海报与涂鸦已将该言的说尽。异常宽敞的活动室的墙上大字涂鸦着Viva la Yosida。 Viva la Yosida. p2-3 大阪/奈良/兵庫 关西有一小半时间在日本桥超市里扫货二次元中古小垃圾，剩下的时间里大概分配给了大阪城天守阁（实际博物馆），大阪府博物馆，兵库县立美术馆（安彦良和原画展），还有陪朋友去奈良看鹿的一整天。 天守阁同样是战后重建，最有趣的藏品是大阪夏之阵屏风的沙盘复原，还有一层楼专门讲大阪炎上史，烧了三回啊三回。隔…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>Itinerarium Japonicum(中)：愛知・岐阜・滋賀・京都 7.20-7.24</title>
+      <link>https://seirandrich.github.io/post/itinerarium-japonicum-2/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/itinerarium-japonicum-2/</guid>
+      <pubDate>Sun, 04 Aug 2024 14:35:00 GMT</pubDate>
+      <description>&lt;p&gt;p1-3 7.20 岐阜市/岐阜県 一下车就是岐阜駅前的黄金信长雕像（p1），在pandemic时期雕像据说是被戴上了口罩，可惜没来对时候没看到。一群れいわ新選組的人在信长像下集会喊着减税，最乐市乐座的一集——说到乐市乐座，在岐阜駅附近就有一座很小的建勲神社，旁边的大旗写着楽市楽座のゆらり地。在岐阜能看到的信长元素远少于在甲府能看见的信玄元素，甲府駅前的交番甚至都是武田菱，但是在岐阜不仅看不到多少胡瓜纹，能看到的时候旁边多半都会有配套出现的桔梗纹（直到来了岐阜我才发现光秀居然也是岐阜出身）。大概确实是美濃膏腴之地谁来都无所谓吧，不像甲斐穷山恶水只有劫掠集团头子能为人称道（笑 再就是岐阜市毗邻长良桥的古建筑风的温泉区划川原町（p2），桥与町都是一部女主角由花泽香菜配音的漫画的圣地，作者也在18年为岐阜旅游pr画了宣传图。長良橋下就是鵜飼饲育区。单就市里的宣传图片的元素很难不让人怀疑岐阜人比起信长更喜欢这种会捕鱼的鸟。 重头戏自然是岐阜城，可惜天守阁同样是事后重建的。十六点的太阳映在长良川上，三县（岐阜・愛知・三重）的腰带闪着金辉（p3）。顺带一提这也是一个地方旅游pr同款机位；城下的商…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>Itinerarium Japonicum(上)：甲府・富士吉田・伊東 7.14-7.19</title>
+      <link>https://seirandrich.github.io/post/itinerarium-japonicum-1/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/itinerarium-japonicum-1/</guid>
+      <pubDate>Sat, 03 Aug 2024 14:35:00 GMT</pubDate>
+      <description>&lt;p&gt;写游记并不是一件轻松的事情，尤其是旅行天数足够长而尝试权衡于控制文本长度和所记述内容的丰富程度时。很不幸，我的文本长度失控了，但所幸其没有失控的那么彻底。于是我决定将半个月的游记分割为三部分分别修改后po出来。希望不会过于轰炸大家的时间线。ご迷惑をかけて本当大变申。 p1-3 7.15 甲府市/山梨県 从左到右分别是在舞鹤城公园（甲斐城遗址）的甲府旅游pr同机位拍下的甲府盆地俯瞰；老虎治水时所修的信玄堤；和《イリヤの空、ＵＦＯの夏》中的重要地标学校游泳池，得益于amigo带的三米自拍杆才伸进高墙拍到内部。此事在我翻译的外传小说中亦有记载。 我的确相当喜欢甲府这样一个虽然是县厅所在地但是繁华程度和中国的县级行政区接近的suburb，喜欢到拍掉了一卷昂贵5294的程度。也的确还有不少照片想发，譬如在甲府駅上拍到的天桥街景和甲府駅外举牌声援加沙的老者们，譬如信玄神社门口买到的风林火山拳击手内裤和信玄神社外拉着我们讲了半天“日本第二山升龙峡”的热情老太太，譬如信玄堤沿岸和釜无川的江入大荒流。但囿于页边太小，姑且就先写到这里吧！ p4-6 7.16-7.17 富士吉田市/山梨県 朋友想复刻芝麻…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>Nadesico Box 购买记录</title>
+      <link>https://seirandrich.github.io/post/nadesico-box/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/nadesico-box/</guid>
+      <pubDate>Thu, 01 Aug 2024 14:35:00 GMT</pubDate>
+      <description>&lt;p&gt;机动战舰抚子号premium box与各种各样的抚子号小垃圾和在京都giant robot展最后看到的抚子号展牌 我承认我的确有一点nadesico痴，ルリルリ也做了两年桌面壁纸之一，在日本桥见到的抚子号周边也是见一个拿一个——当然我不觉得这完全是我的问题，毕竟带剧场版絵コンテ的限定cdbox只要800円，塞满了各种设定集和小玩意儿的诚意十足的premium box只要6000円——把这东西搬回国可算是让我受了不少罪，反观放在它旁边的相对迷你许多的可曾记得爱盒子价格就是五位数起标。只能感谢这97年的老玩意儿还真是在日本一点人气都没有啊！ 盒子的内容充实的难以用语言形容，虽然打开盒子就是一张“我们又延期了真是对不起”的道歉信让人哑然失笑，但毕竟我也是在快30年之后才打开这份time capsule。其他的小垃圾就是透明文件夹，50円分量的电话储值卡，琉璃琉璃团扇扇面。无一不是时代的眼泪。 挪开文件夹就是剧中剧ゲキガンガー3（激钢人3）的设定集，然后视觉书，staff访谈，设定集，絵コンテ这类常规内容依次排开。再往下的两小本一本居然是琉璃琉璃童话书——气氛最合适的一集，另一本是台本中修正…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>[翻译] 如果(春)梦是(春)梦的话 特典短篇 [中国翻訳]</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-339297/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-339297/</guid>
+      <pubDate>Wed, 05 Jun 2024 15:24:00 GMT</pubDate>
+      <description>&lt;p&gt;作者: 石川博品 翻译: 我 润色: @Muscle Museum 光亮的天空昭示着此刻是梦境的世界. 女孩的白皙肌肤映出光泽, 连她自己都看得出神. 身为吸血鬼的她尽管沐浴在强光之下, 肉体也丝毫没有半分化为灰烬的迹象. 身着制服的男孩背朝女孩一侧坐在地上, 因为是梦, 所以知道是赖雅; 因为是梦, 女孩的作弄也分外大胆. “是——谁呀?” 女孩从身后抱紧男孩, 用手遮住他的眼睛. 赖雅用白天的人类特有的温热的手攥住女孩的手, 将其从自己的头上剥离开来. “什么啊, 是你这家伙啊.” 男孩转头回望, 喉结微微颤动. 突出的血管从耳朵下方蜿蜒到锁骨之间. 这幅情景成了摧毁女孩忍耐心的最后一根稻草. 她露出尖牙, 大口咬向他的脖子. 无法抑制的吸血鬼的本能驱使她咬破了他的劲动脉. “你在干啥啊……别弄了…….” 赖雅的脸因痛苦而扭曲. 她的牙齿咬向更深处. 喷出的血液从嘴角溢出, 染红了他的白衬衫. 洒落些许都是浪费, 她的喉咙呜鸣, 努力将血一饮而尽. 但是进到口中的只有唾液, 什么味道都没有. “嗯?” 影宫从枕头上抬起头来, “这就完了吗?” 她翻身时将并排放在床头的几本未合上的…&lt;/p&gt;</description>
+      <category>翻译</category>
+    </item>
+    <item>
+      <title>“皇道乐土, 爰得我所? ”《圣兽之王》随记和碎碎念</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-337184/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-337184/</guid>
+      <pubDate>Fri, 12 Apr 2024 17:03:00 GMT</pubDate>
+      <description>&lt;p&gt;cover illust. : 加藤拓弐 X@isiyumi 差不多两周之前刷到加藤老师开始玩圣兽之王, 突发恶疾地莫名很想玩, 看到抽象的中译截图(“招安”)之后决定下个日版, 终于在nsbrew与鬼佬广告网盘搏斗之后找到了生肉, 还恰逢suyu套皮冥土追魂. 不得不感叹电子垃圾制造商和其相应的模拟器生态也是现代游戏史上的一出工业奇观了. 刚开玩两个钟头, 就有一种难言的即视感扑面而来——“你的剧本和人设是后加贺火纹的王子复国记样板戏, 你的属性成长值和转职系统是火纹, 你的大地图准即时制战斗系统是皇骑1, 你的配音和艺术风格是更媚宅的皇骑2, 打通之后一看staff甚至连配乐都是我跌崎元仁写的, 你究竟是谁?” 抱着这种即视感想着感谢香草社弥补了我没生在那个srpg鼎盛的传说年代的缺憾开心地玩了40个小时, 逐渐开始感觉被秉持“友情努力胜利”宗旨的脚本家膈应到. 到了70个钟头的时候这种不快感达到了顶峰——真是革命性全无的剧情设计. 于是我愤怒地写道: 比起娜拉本人我还是更关心娜拉走后会怎样——战后秩序如何重建？利益如何分配？雅尔塔会议谁来开？在反ゼノイラ戦争中起到唯一主导作用的…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>[搬运] [考据] “林中象”的比喻</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-331615/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-331615/</guid>
+      <pubDate>Wed, 24 Jan 2024 11:59:00 GMT</pubDate>
+      <description>&lt;p&gt;基本上搬自这里. 原文作者的解读我觉得无趣, 所以只搬运事实部分. 在無罪中，有一句形容巴特的評價 「 獨步天下，吾心自潔，無欲無求，如林中之象 」。 在字幕中是這樣的寫的出處 出自日本學者中村元的翻譯著作《佛陀的話語－－尼波多經》第十四章「憎恨」。 這個出處，讓我很好奇，在網絡搜索後，並沒有找到這部經典的直接出處。只是發現有的網友列出了另外一個參考 另在《大藏經》[本緣部]里有這樣一段話：寧獨行為善，不與愚為侶，獨而不為惡，如象驚自護。都是佛語，悟不出其意也罷 這個出處，還是沒有讓我滿意的。希望找到更明確的出處。畢竟這只是引用了中村元的翻譯作品中的字句，並不是真正的出處。 線索就在「尼波多經」這個名字上。在巴利語中，我們能找到這個中文名字實際上是 Sutta-nipata，這個也是中村元教授翻譯經典的原名。 我們依循這部經典的原名搜索，發現有些人會很遺憾的說，這部經典並沒有中譯本，只有英譯本和依據英譯本翻譯的日譯本。 實際上，這個遺憾是沒有的，這部經典很久以前就被我們翻譯成了中文。而且尼波多經這個比較生硬的名字，早已被我們偉大的譯經師們意譯為讓我們更熟悉、也更符合原意的名字《法句經…&lt;/p&gt;</description>
+      <category>存档</category>
+    </item>
+    <item>
+      <title>HKSpeedRun: GitS, Gunpla, et al.</title>
+      <link>https://seirandrich.github.io/post/hkspeedrun/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/hkspeedrun/</guid>
+      <pubDate>Sun, 14 Jan 2024 14:35:00 GMT</pubDate>
+      <description>&lt;p&gt;w/ @月都人形 20261213: 没有什么特别长的文本，放点图好了 可惜我在去HK的时候还没能成为特异人士，要不然我一定 柴灣 北角 銅鑼灣 灣仔 中環 金鐘 尖沙咀 油麻地 旺角 太子 九龍塘 沙田 上水 羅湖 深圳 廣州 廈門 台北 福州 南京 上海 北京 中環 赴港之前专门把攻壳无罪的分镜集拿出来拍了几张，准备比照着拍街景。事实上正如被拆除的九龙城寨一样，强光光源的增加和街边招牌覆叠的拆除让还原分镜的难度骤增。对此也只能评价一句“市容和治安都变好了”吧。毕竟我最讨厌的就是喜欢发问“工业化给可可西里的牧民除了现代生活还带来了什么”的那种人。 老破小与远处霓虹辉映的高层建筑，裸露的管线和阀门，还有标志性的繁体字招牌都是将传统赛博朋克定义的重要要素。总之这次白平衡拉的很极端，试图展现人的缺位的时候全部都拉到冷色调，vice versa. 在夜探中环时我也发现了一些“有人味儿”的店铺，具体来说譬如卖着算下来大概比内地还便宜的奥利奥的零食店。在街边能听见鬼佬抱着小孩唱法语字母歌的国际化大都市的名为中产阶级与世界公民共同意识的刺眼耀斑无法笼罩之地——就像攻壳sac gig中的择捉一般—…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>姫君の青い鳩－オリンポプラのこずえに伝わる物語－</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-329145/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-329145/</guid>
+      <pubDate>Sun, 24 Dec 2023 07:07:00 GMT</pubDate>
+      <description>&lt;p&gt;本文为皇牌空战5中的作中作绘本就是大家的老婆永濑手里那本. 搬运自这里. 官方朗读剧的地址在这里. 值得一提的是这东西被实体化且少量发行了, 现在价格高得十分夸张. 有朝一日大概会翻译, 大概会当作寒假旅途中的佐料吧. Ⅰ『はじまり』 これは、とあるものたちにつたわる、小さな奇跡のお話です。 あるところ、緑と暖かさにつつまれたいなかの国のお城に、鳩は住んでいました。 子供のころ、けがをして城の庭に落ちていたところを、お姫様にひろわれたのです。 なにしろ小さな羽根がもげたように痛いほどのひどいけがでした。 体じゅうが痛み、枯葉のベッドに横になっているしかなかったところを、姫に助けてもらったのです。 鳩がいるのは姫の部屋のすみっこ、窓のちかくにつるしてある小さな鳥かごの中でした。 鳥かごに入っているといっても、鳩にとってまったく“ふまん”はありません。 姫はいつも鳩に気づかってくれるし、ここから見える景色と、なによりも姫の毎日を見るのが好きでした。 体も元気になり、鳥かごの中をぴょんぴょんと跳ね回っています。 Ⅱ「姫の病気」 鳩は、今の暮らしが好きで、そんな毎日がずっとつづいて欲しかった…&lt;/p&gt;</description>
+      <category>存档</category>
+    </item>
+    <item>
+      <title>2023个人向年度作品收集</title>
+      <link>https://seirandrich.github.io/post/bangumi-index-51838/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-index-51838/</guid>
+      <pubDate>Sat, 23 Dec 2023 13:29:31 GMT</pubDate>
+      <description>&lt;p&gt;2023剩下不到10天还在考试月我不觉得会有什么变动了, 以及引歌词写评价真省事啊. 機動戦艦ナデシコ 年度TVA.1. 我将他埋在赤杨树下/闪电的光照亮了整个山岗/我没能看到我的影子/才知道刚刚埋葬的就是自己 BLACK LAGOON The Second Barrage 年度TVA.2. 后效半个月的一记猛毒. 劇場版 Gのレコンギスタ Ⅴ 死線を越えて 年度剧场版. 一扫翳于二百年UC之上的阴霾, 某种意义上的类《城市与群星》构文. イリヤの空、UFOの夏 年度ラノベ. 不要忘记, 太阳燃烧的那一日/那温柔的五月/不要忘记, 那开往远方的火车/时光匆匆, 往日不再 Pathfinder: Wrath of the Righteous videojuego del año. pf1r规则书只用五成实力就能震慑[影响心智][意志]我这种trpg乡毋宁, 而猫头猫的文字功底更是香过豆瓣酱的佐餐料. 最纯粹而优秀的数值游戏叠加上最纯粹而优秀的文字游戏, 与郊游欺诈不同的一段真正的史诗. 陰の実力者になりたくて！ 年度新番. 虽然今年我感兴趣的就没几部, 看下去的更少. 说实话影实的成功…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>[译] 伊里野的天空, UFO之夏的恋爱喜剧</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-328795/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-328795/</guid>
+      <pubDate>Wed, 20 Dec 2023 09:50:00 GMT</pubDate>
+      <description>&lt;p&gt;原作 X@fuminari_nov 汉化 我 那么, 敬请见证 pid=103604879 pid=103605284 pid=103944798 Part I pid=103944798 Part II pid=104551478 pid=108701113 pid=109282239 pid=110676710 pid=114614011 关联条目 イリヤの空、UFOの夏 イリヤの空、UFOの夏 イリヤの空、UFOの夏 コミック&lt;/p&gt;</description>
+      <category>翻译</category>
+    </item>
+    <item>
+      <title>Profile页提到的文艺工作者的我流作品</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-323482/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-323482/</guid>
+      <pubDate>Thu, 10 Aug 2023 15:36:00 GMT</pubDate>
+      <description>&lt;p&gt;声优: 早見沙織: 人人都爱高垣枫. 能登麻美子: 初 恋. 中村桜: 建议当奥术魔刃用. 川澄綾子: 我最喜欢的二人の旅作品的女主角. 动画: 押井守: 政治/“爱情”/SF/「存在主义」. 渡辺信一郎 公路片1/公路片2/河森正治挺有眼光的, 渡边X菅野洋子第一次共演. 富野由悠季: 不论是黑还是白, 所不变的是“但是归根结底是你们的”式的希望. 漫画: 長谷川裕一: 除了海盗还有什么别的吗? ごさいじ: 同人作家はコスプレえっちの夢を見るか-&amp;gt;短发巨乳纯爱单行本. ヘリオ: となりのあやねさん 出先でばったり編-&amp;gt;年上系巅峰. えーすけ: 褐色エルフJKとなぜか同棲してます。-&amp;gt;Weekly快楽天上连载的小短篇, 完美演绎了esuke老师画表情的精髓. 有暴碧组的带赏析的版本. 朝峰テル: うえがお好き♥-&amp;gt;女上榨汁姬专精. 赤城あさひと: 不良っぽい彼女とダラダラ×××シたい。-&amp;gt;同样是长于表情和姿势和分镜和冲击力而不依托于汁水飞溅的vanilla鉴作. どじろー: むぼーび! -&amp;gt;有料少女系列是很有名, 但我还是推荐先看看早期vanilla. 带点嘲讽的假小子被反杀剧情.…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>[旧闻] 随BD发表的特典插画</title>
+      <link>https://seirandrich.github.io/post/bangumi-blog-321904/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-blog-321904/</guid>
+      <pubDate>Mon, 19 Jun 2023 03:51:00 GMT</pubDate>
+      <description>&lt;p&gt;source 森冈老贼做不到的事情(指P2)插画师替他做到了, 他真的我哭死 关联条目 星界の紋章 星界の戦旗 星界の戦旗II 星界の戦旗III 星界の紋章&lt;/p&gt;</description>
+      <category>存档</category>
+    </item>
+    <item>
+      <title>2022个人向年度作品收集</title>
+      <link>https://seirandrich.github.io/post/bangumi-index-42127/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/bangumi-index-42127/</guid>
+      <pubDate>Mon, 09 Jan 2023 02:53:23 GMT</pubDate>
+      <description>&lt;p&gt;从年初赛博养胃治好之后就开始大看特看, 想了想还是做个记录. ACE COMBAT 7 SKIES UNKNOWN 特别奖. 治好我电子养胃功不可没. 楽園追放 -Expelled From Paradise- 特别奖. 治好我电子阳痿功不可没. saitom确实色. カウボーイビバップ 年度最佳TVA. 看完之后又陪对门兄弟刷了一遍. 属于是站在动画审美制高点的作品了. 渡边的两部TV公路片我都十分钟情, 大概是期望找他在平淡无波的日常中借一些异质化的生活体验吧. 機動警察パトレイバー 2 the Movie 年度最佳剧场版. 虽然是因为认识的物理老师力荐的原因才去看, 看完之后大受震撼. 機動戦士ガンダム 第08MS小隊 年度最佳OVA.1. 逻辑最二刺螈的一部UC系, 天田士郎这个形象比起战士更像jrpg的勇者(笑). 紧凑的剧情, 明快的配乐和极具真实感与张力的机械战斗让我猛看两个晚上. 短发美少女艾娜也很符合我的性癖. 戦闘妖精雪風 年度最佳OVA.2. 虽然比起小说内容和主题都有大幅度魔改(体量所限), 但是不管是空战场景还是残余的些许神林长平先生的点子都叫人拍手称快.…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>末人宣言</title>
+      <link>https://seirandrich.github.io/post/Manifesto_of_der_letzte_Mensch/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/Manifesto_of_der_letzte_Mensch/</guid>
+      <pubDate>Wed, 28 Dec 2022 19:34:42 GMT</pubDate>
+      <description>&lt;p&gt;因为这两天一直在玩传颂之物: 虚伪的假面的同时在拼rx-105, 一直在想这篇文章, 重读几遍之后深夜发病写出来的这东西. 我们正处在黑铁时代. 漫无目的的后现代性披上了名为“全球化”与“carpe diem”的羽织, 毫无疏漏地渗入了社会的每个角落. 人与人之间被解离. 原子化的个体以终端外屏幕前冰冷的输入端的方式疏朗地勾勒世界的轮廓. 与世界力量投射的单极化伴生的是投向内部而非更广阔的天地的目光. 以取代感官刺激和情感刺激为目标的廉价精神消费品被大量生产, 并作为流水线作业的结果被投放到所有人眼前. “所有的直接存在, 一切都被转化为一个表象.” 世界的一切以日常生活的形式被刻画, 但尚未有任何其属于这个世界的证据. 人类开始忘却. 或者说人类从未真正忆起作为整体的“人类”的样貌, 那个橄榄色皮肤的维特鲁威巨人, 祂的炯炯目光如离弦的箭, 直射向月球背面. 在祂身畔是无数无匹的乌拉诺斯的巨剑直插入天空. 被后现代性所规训的末人大喊着:“不!” 他们(或我们)对维特鲁威人视而不见, 正如其看不到房中巨象. 他们(或我们)同样抬头仰望, 但目视所及空无一物. 他们(或我们)将悬挂在巨…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>GitS TVA-S2的一些遐想</title>
+      <link>https://seirandrich.github.io/post/gits-tva-s2-de-yi-xie-xia-xiang/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/gits-tva-s2-de-yi-xie-xia-xiang/</guid>
+      <pubDate>Fri, 14 Oct 2022 13:53:10 GMT</pubDate>
+      <description>&lt;p&gt;从班固米搬过来了, 总觉得留在那边有点羞耻. 看完GitS-SAC 2nd GIG, 感叹于动画制作的精良程度和洋子阿姨配乐的高规格之外同样不得不感叹的是感情线的失败——又或者说, 更彻底的成功. 这取决于是否将这种描写作为“打破第四面墙”的手段. 通过身边统计学手段, 我充分相信不喜欢白毛哥这样一个标准的二刺螈男主/圣人/cult头子形象的人占到了压倒性的多数: 在一个大家都很真实的世界突然空降一个自带semi主角光环的角色, 与此同时母猩猩动容于初恋情结疑似是有点人设崩坏, 白毛哥的出现不亚于在罗马帝国衰亡史里把先祖凯撒描写成一个玛丽苏男主. 但我有一个朋友我真有一个朋友认为白毛哥的出现更多的是起到了讽刺作用. 下面是我揣度他的想法并掺杂些微个人理解之后的产物: 设计出一个二次元男主, 但他实际上只是大棋中的一粒棋子, 无法改变任何事情, 以此来讽刺同行在人物设计和剧情编排上的乏力. 说实话, 我并不认为作者真的这样想——会在一部严肃科幻作品中, 用一个毁了正常观众观感的改变重要剧情走向的要素只为了实现一个大河内式的笑谈戏言的效果. 更何况最基本的理解是白毛哥设计出来是为了写素子…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>转载: 超越自恋——科幻给文学的机会/刘慈欣</title>
+      <link>https://seirandrich.github.io/post/liu-cixin-speech/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/liu-cixin-speech/</guid>
+      <pubDate>Wed, 06 Jul 2022 17:35:21 GMT</pubDate>
+      <description>&lt;p&gt;《山西文学》 2009年第07期 意外看到这篇文章, 我很喜欢. 转自豆瓣. 曾经(大约初三)装模作样地不喜欢刘慈欣, 理由无非是文字“匠气”和缺乏“人文关怀”(那会大概还盲目崇拜何夕). 现在回头看, 在所谓中国科幻的三驾马车当中, 其他两人就像在玩文字游戏. 当然不是说新生代的华裔科幻作家(相比之下人文色彩更重的一群人)如郝景芳, 刘宇昆或特德姜不好, 但刘慈欣的文字在中国科幻史上是无可替代的cornerstone. 一 没想到有一天能与文学走得这么近,因为直到现在,我也不是一个文学爱好者。人们是从不同的路聚集到科幻这个广场上的,有的出于对文学的热爱,有的则是因为对科学的迷恋。我属于后者。 现在,人类可以在不到一个小时的时间里环绕地球,但我们能看到的最远的星系,光线也要走150亿年;从时间上看,如果把宇宙诞生至今算做一年的话,人类的出现只是最后一秒钟。但在我同文学有限的接触中,一直有一个声音在耳边絮絮叨叨,告诉我只有这灰尘般的地球和人类出现后这弹指一挥的时间值得去表现去感受,其余那广漠的时空都不值得一瞥,因为那里没有人,没有人性,文学是人学。在文学中,由于人性超越一切的吸引力,太…&lt;/p&gt;</description>
+      <category>存档</category>
+    </item>
+    <item>
+      <title>附庸风雅小记(on going)</title>
+      <link>https://seirandrich.github.io/post/frei-aber-froh/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/frei-aber-froh/</guid>
+      <pubDate>Tue, 26 Apr 2022 20:12:49 GMT</pubDate>
+      <description>&lt;p&gt;记录一些自说自话, 除了太丢人的内容之外大概会保证记录的忠实性或对已记录内容的本意的诠释. 2022/07/06更新 由于太懒, 干脆用作音乐会门票记录/回放器材更动记录. 为了体现出我的俗人龙b本质, 封面用我最喜欢的后宫卖肉下饭片 ストライク・ザ・ブラッド的种田梨沙. 2022/04/23 去听了XSO的Brahms Symphony Nr. 3. 余音绕梁. Frei Aber Froh. 2022/05/02 又把阿兰诺夫斯基对肖5的decipher翻出来看了一遍, 但是我还是听不出编者说的想法啊. 什么复现鲁斯兰与柳德米拉的乐器配置和和弦来表达主部占据主导地位的同时通过副部从金碧辉煌到再也无法复现(“先是高音小提琴再是低音部分尝试复现主题, 然后各声部从静滞中恢复, 转到知名的D大调上的降B, 随后是撕心裂肺的‘胜利颂歌’——在此之后再无声音发出了”)类似的话我是一点也听不出来. 只能说毕竟从30s开始对这首曲子的争论和定性就没停过. 我听不出来也是理所因当而可以原谅的吧. 前面一篇对普罗高菲耶夫的一些背景陈述我在听了机核网那个播客 苏联美学演义之后大概能知道他在说哪些人,…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>别了, PS Audio Nuwave!</title>
+      <link>https://seirandrich.github.io/post/goodbye-nuwave/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/goodbye-nuwave/</guid>
+      <pubDate>Tue, 19 Apr 2022 20:04:53 GMT</pubDate>
+      <description>&lt;p&gt;明天西安解封, 快递恢复后就要把这台PS audio nuwave dac (digital-analogue converter)送去卖掉了, 今天晚上最后用它播一遍肖8“斯大林格勒”权作告别. 其实我本来没打算卖, 挂在海鲜市场上边挂边听, 结果当天就给人秒了, 就只好卖掉了. 前前后后听了两个多月? 对应的功放用过科学机sp200, 国产一个感觉是何庆华等价类的上海老叶和现在用的AT bha-100——听感上的差异我觉得也没什么好写的, 我就一纯纯的hufi爱好者, 我笃信“一糊遮百丑”——事实上失真“很干净”的电子管功放bha-100就让一些原先刺耳的录音温润了不少, 其中有几分心理作用的影响我尚不能断言, 但看着PCB上的橙色LED柔光和电子管发出的幽幽辉光辉映而产生的安慰剂效应也确实让我舒服了不少. 其实听感倒在其次, 毕竟我就一聋子. 更何况按照科学怪人amirm的说法, 一个电声性能在阈值之上的dac应该是transparent的, 并不会对换能器的声音有什么额外的影响——这个观点的正确与否我持保留意见. 但是这两个月最大的经验是一个我觉得比较可信的结论: 绝大多数人…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>为什么我决定从纯数学跑路</title>
+      <link>https://seirandrich.github.io/post/run/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/run/</guid>
+      <pubDate>Fri, 25 Feb 2022 16:57:31 GMT</pubDate>
+      <description>&lt;p&gt;2月21日也就是泛函分析考完的当天晚上, 我在一个键政群吹毛的时候做出了quit pure math的决定. 事实上于我而言这并不是一个困难的选择. 虽说我素来喜欢骑墙, 不到最后时刻都宁愿保留选择的开放, 但这次我更宁愿把话说的死一点, 某种意义下也算是向我大学生活的前三年(前五年?)的挥手作别. 如果把最主要的原因说的冠冕堂皇一点的话(虽然我素来讨厌我自己也弄不明白的社科黑话), “我不寄希望于虚妄而不切实际的幻想, 将社会和社群对我的规训祛魅从而追求内心的宁静和与自我的妥协”; 若是将这段意味不明的abstract nonsense换成朴实而人人可懂的白话, 则是“我寻思我也写不出好论文, 干嘛自我拷打”. 数学绝非一个容易的学科, 不论纯粹数学或是应用数学——我相信不管是哪一方面的好工作都是绝顶聪明的人耗费足量的时间和心血做出来的. 但偏应用的学科其一大特点是单纯就“做出有价值的成果”一点而言, 其难度至少看上去是远小于纯粹数学的. 这三年的数学训练并没有直接否认我能在纯粹数学上做出成果的可能, 但至少否认了我能够相对轻松地, 维持一定程度上的life-work balanc…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>披着拟真游戏皮的王道系JRPG: 「王牌空战7: 未知空域」初见评测</title>
+      <link>https://seirandrich.github.io/post/skies_unknown/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/skies_unknown/</guid>
+      <pubDate>Sun, 16 Jan 2022 01:11:59 GMT</pubDate>
+      <description>&lt;p&gt;许久没有正经玩过rpg了, 恰逢西安疫情, 期末考试延期, 对门好哥哥遂邀我去他宿舍坐天牢. 王牌空战也算是闻名已久, 就是一直放在“有生之年”的wishlist里. 以下所有评价均来自于“在此之前从未上手过此系列”的系列新玩家的第一视角. 标签化的总览和量化指标 总游戏时长: 约30小时 游戏设备: Xbox Series X/精英一代手柄/小米52寸4K电视, 这对于常年PS4配19寸小屏幕的我而言算是真实高配了. 加分项: 配乐, 主要人物塑造(Cossette公主), 背景板人物塑造, ”飞行的实感“, 机设(虽然这个分大概得加在米高扬和苏霍伊头上). 扣分项: 战斗判定AI(希望加入模糊判定), 主要人物塑造(Mihay), 坐牢关的游戏体验(毫无成就感地坐牢). 最终分数: 尝试按照我传统的jrpg评分项打分: 游戏性: 9/10 不管说它是空中黑魂也好还是空中COD也好, Project Ace的25年的专业空战游戏制作史可不是盖的. 虽说七代算是历代正作中最简单的一作, 但作为系列新人, 在折磨的学习曲线之后还是获得了一个极其良好的体验. 这一分扣在坐牢关的真实折磨感…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>《艾比斯之梦》短评(兼谈《乐园追放》): 去他妈的日式美学!</title>
+      <link>https://seirandrich.github.io/post/ai_no_monogatari/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/ai_no_monogatari/</guid>
+      <pubDate>Thu, 06 Jan 2022 16:48:54 GMT</pubDate>
+      <description>&lt;p&gt;今天大概是跟网友聊色情漫画的时候给他推荐了ごさいじ老师, 他翻到 再会つづり 一本时聊到了第一面描述里的“有关恋爱, 没有人死亡, 没发生意外, 没人生病, 结局具有冲击性”的小说. 他推荐了 夏日重现(Summer Time Rendering)和 艾比斯之梦, 因为对后者的名字有点熟悉但是对内容毫无印象, 我决定今天中午翻一遍这个小说. 封面用Космодром Байконур. 其义自现. 说实话结局并不具有冲击性, 不如说完全就是意料之内情理之中的结局; 而且也大概跟恋爱喜剧没啥关系. 我也懒得在这里重述剧情梗概——“避免剧透”是一个在写书评时很方便的偷懒手段. 但是看这种日式科幻完了之后郁结于心, 实在是不吐不快. 那就让我在这里简单输出一下情绪吧. 小说的设定算是(传统的)近未来失控机仆的世界里小伙子被萝卜抓走之后的科幻版雪赫拉萨德. 说到底, “人\rightarrow萝卜”这种演化大概是算不上物种迭代的吧. 首先绝对不可能是经典生物学意义下的进化就是了(笑), 看这种人类被自己的造物取代的小说只会让人感觉到无力, 同类的主题如果更传统一点就是典中典之宇宙人和地球人的…&lt;/p&gt;</description>
+      <category>杂谈</category>
+    </item>
+    <item>
+      <title>2021冬 西安疫情封楼生存日记</title>
+      <link>https://seirandrich.github.io/post/winter_under_plague_2021/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/winter_under_plague_2021/</guid>
+      <pubDate>Fri, 31 Dec 2021 20:27:44 GMT</pubDate>
+      <description>&lt;p&gt;记录西安臭鸡大学因为迎合市防疫需求在长期不作为后封宿舍楼的日常. 封面用钓鱼佬, 因为我也是钓鱼佬. 2021.12.30(Day 0) 和匡子在中楼自习. 核酸排了一个多小时, 做核酸期间一码通崩了两次. 餐厅本日起禁止堂食. 群里看到疑似封宿舍楼消息流出, 多方核实并且看到数个辅导员闪烁其词的态度之后接受“封楼为真”的假设. 2000左右从教学区被赶出来了, 说明天开始封教学区. 北五楼门锁了. 2200在西14的朋友率先给出了封楼实锤. 2300制作了取餐工具, 钓鱼佬绝不空军! 2330出入卡(良民证)发到了手里. 良民证每天可以使用三人次, 所幸东11是三人寝, 平均每人每天可以摊到一次洗澡机会. 2021.12.31(Day 1) 导了C99之后睡到了0900, 起来收拾了一下看了点数理统计. 通知今天不做核酸. (最后似乎是听完柴可夫斯基主题变奏曲后)1100出宿舍门买饭, 锡纸包饭排了10分钟队伍没前进, 就去买了面. 钓鱼佬正义钓鱼. 1140洗了澡, 水温40度左右, 水压很小. 而后知道澡堂开放时间提前到了1100. 听说有人买锡纸包饭排了一个多小时都没排到.…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>2021年行将结束时的一点无病呻吟</title>
+      <link>https://seirandrich.github.io/post/2021-final/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/2021-final/</guid>
+      <pubDate>Wed, 29 Dec 2021 06:18:53 GMT</pubDate>
+      <description>&lt;p&gt;按照历年的惯例, 原本这点东西是该在21年耶诞节写成的, 但是当天我正因为考研与疫情被迫蜗居于宿舍, 痛苦地低效内卷着数理统计, 所以就鸽了. 现在因为疫情加重, 考试被迫推迟, 多出来的一大堆时间总感觉内卷也很乏力, 于是又把写这东西重新提上了日程. 前几年都是用onedrive notes啥的随便一写, 写完了截图丢上空间, 这次正经用typora写反倒有些难以下笔. 总而言之先把2021的年表和大事纪(笑)整理出来吧. 想了想封面图就用 噬血狂袭的女主吧, 毕竟今年没打啥游戏, 这片是看动画看到的唯一好活了. Timeline 1月. 没回家, 在兰蒂斯城借租梁浩然的房子住, 看伍鸿熙, 买了一大堆物理书(虽然几乎没翻过). 看了痕量Sobolev空间内容, 感受到了自己对于分析学的爱和对于抽象废物的恨. 拼了unicorn里假夏亚的机体. 在拼假鸭的时候看了 魔弹之王与战姬, 女一号我挺喜欢的, 银发大姐姐kksk, 以及横山克的配乐写的真好. 拼了一个kotobukiya的胶. 2月. TNO用朱可夫统一了一次俄罗斯. 开学, 报了大三下的必修课(事实证明这是毫无必要的,…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>Sennheiser线下门店半日游记</title>
+      <link>https://seirandrich.github.io/post/sennheiser-trip/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/sennheiser-trip/</guid>
+      <pubDate>Sun, 10 Oct 2021 19:16:11 GMT</pubDate>
+      <description>&lt;p&gt;今天去曲江区一个私立医院打安徽智飞CHO疫苗第二针, 想着难得出来一趟, 就去了雁塔区/曲江区的两家授权耳机店体验产物, 毕竟盲狙总是让人不放心, 而声音这种东西又有大量主观性. 作为预警, 本文含有大量主观看法, 脑放因素, 非标准用语, 与主题无关的累牍废话. 所造成不适体验均与作者无关. 本文封面来自Yes- The Ladders, 我最喜欢的专辑之一, 有我第一喜欢的Homeworld和The Messenger. Part 1. 曲江安仁医院的疫苗体验 今天差不多0820起床, 0900从学校东南门出发骑车去曲江安仁医院打第二针疫苗. 路程如上所示, 事实证明高德导航就是瞎导, 胡乱语音播报导致我在气温9度的高架上至少多骑了1km. 总而言之0930堪堪赶到医院. 零零星星三四个人打疫苗, 但是据他说疫苗一份是两人份, 必须等到第二个打CHO的人才能打. 至于今天到底有没有第二个预约CHO的人, 那个前台司马脸语焉不详——意思就是想骗我留下. 等了差不多半小时来了俩中年女的, 那前台又让她们先打了. 差不多等到45分钟之后才来了一个胸牌上写着中建项目经理的人跟我一起把这疫…&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+    <item>
+      <title>Old World Blues</title>
+      <link>https://seirandrich.github.io/post/index_of_the_old_times/</link>
+      <guid isPermaLink="true">https://seirandrich.github.io/post/index_of_the_old_times/</guid>
+      <pubDate>Mon, 27 Sep 2021 23:51:44 GMT</pubDate>
+      <description>&lt;p&gt;搬运之前写过的一些东西,大概是无序排列. 2019 我从《科学问道》中学到的 2020 大众视角中的朱丝缇缇雅 小镇做题家会梦到西西弗的巨石吗? 2021 拓扑考后的有病呻吟 延安纪行&lt;/p&gt;</description>
+      <category>随记</category>
+    </item>
+  </channel>
+</rss>
